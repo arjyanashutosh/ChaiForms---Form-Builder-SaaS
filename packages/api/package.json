@@ -1,0 +1,27 @@
+{
+  "name": "@repo/api",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "dotenv-cli": "^11.0.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@repo/services": "workspace:*",
+    "@repo/auth": "workspace:*",
+    "@repo/db": "workspace:*",
+    "@repo/validators": "workspace:*",
+    "@repo/utils": "workspace:*",
+    "@repo/email": "workspace:*",
+    "bcrypt": "^5.1.1",
+    "@types/bcrypt": "^5.0.2",
+    "next-auth": "^4.24.11",
+    "drizzle-orm": "^0.45.1",
+    "@trpc/client": "^11.8.1",
+    "@trpc/server": "^11.8.1",
+    "trpc-to-openapi": "^3.1.0",
+    "zod": "^4.3.5"
+  }
+}
